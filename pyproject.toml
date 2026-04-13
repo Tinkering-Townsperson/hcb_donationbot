@@ -14,7 +14,7 @@ requests = "^2.32.3"
 [tool.poetry.group.dev.dependencies]
 build = "^1.2.2.post1"
 flake8 = "^7.1.1"
-pytest = "^9.0.2"
+pytest = "^9.0.3"
 twine = "^6.1.0"
 wheel = "^0.46.3"
 
